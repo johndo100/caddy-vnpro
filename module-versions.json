@@ -1,20 +1,20 @@
 {
-  "last_checked": "2026-12-11T13:41:42.768987+00:00",
+  "last_checked": "2026-12-12T13:40:54.633319+00:00",
   "modules": {
     "github.com/caddy-dns/cloudflare": {
       "repo": "caddy-dns/cloudflare",
       "last_commit_sha": "a8737d095ad5a48ca031cea6ab704057dbc2d250",
-      "last_checked": "2026-12-11T13:41:41.845749+00:00"
+      "last_checked": "2026-12-12T13:40:54.004451+00:00"
     },
     "github.com/sarumaj/caddy-cdn-ranges/v2": {
       "repo": "sarumaj/caddy-cdn-ranges",
-      "last_commit_sha": "d6fc6c3be04b31a34df124dace740928d1b28114",
-      "last_checked": "2026-12-11T13:41:42.271959+00:00"
+      "last_commit_sha": "0ea57f84d67181436362b7dfbc18ad7acd7696ea",
+      "last_checked": "2026-12-12T13:40:54.367163+00:00"
     },
     "github.com/fabriziosalmi/caddy-waf": {
       "repo": "fabriziosalmi/caddy-waf",
-      "last_commit_sha": "4161c17768369227981447722598baf5b83dcdb5",
-      "last_checked": "2026-12-11T13:41:42.768956+00:00"
+      "last_commit_sha": "cce716422d5e0b85d7a189097a7b4ba0514dadcf",
+      "last_checked": "2026-12-12T13:40:54.633283+00:00"
     }
   }
 }
